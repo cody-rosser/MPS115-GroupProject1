@@ -20,7 +20,7 @@ def sums_of_squares(n):
                 count += 1
     return count
 
-N = 10
+N = 20
 print(f"{"n":5}{"n (mod 4)":10}{"# of sums":8}")
 for i in range(N+1):
     print(f"{i:<5}{i%4:<10}{sums_of_squares(i):<8}")
